@@ -1,0 +1,1289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>ToKnow.ai</title>
+<link>https://toknow.ai/</link>
+<atom:link href="https://toknow.ai/index.xml" rel="self" type="application/rss+xml"/>
+<description>// Research, Numbers and Insightful Ideas //</description>
+<image>
+<url>https://toknow.ai/images/logo.png</url>
+<title>ToKnow.ai</title>
+<link>https://toknow.ai/</link>
+<height>144</height>
+<width>144</width>
+</image>
+<generator>quarto-1.6.42</generator>
+<lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Leftover ChatGPT Prompts Show AI Is Writing Laws and Rulings Worldwide</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/ai-written-laws-chatgpt-prompts-kenya-ruling-parliaments/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/ai-written-laws-chatgpt-prompts-kenya-ruling-parliaments" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/ai-written-laws-chatgpt-prompts-kenya-ruling-parliaments/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/ai-written-laws-chatgpt-prompts-kenya-ruling-parliaments/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Chatbot text keeps turning up in official documents: a reply label in a US amendment summary, an editing note read aloud in a Canadian legislature, a request to ChatGPT in a Kenyan court ruling and invented sources in South Africa’s draft AI policy.</p>
+<p>The Inter-Parliamentary Union’s 2026 World e-Parliament Report, covering 118 parliaments and chambers in 89 countries, says <strong>88% of parliaments now report using AI</strong> (<a href="https://www.ipu.org/news/press-releases/2026-11/new-ipu-report-encourages-parliaments-put-governance-before-technology">IPU</a>). The IPU adds that this use “is often informal and undeclared” (<a href="https://www.ipu.org/innovation-tracker/story/implementing-ai-in-parliaments-taking-stock-and-planning-next-steps-together">IPU</a>).</p>
+<hr>
+</section>
+<section id="united-states" class="level2">
+<h2 class="anchored" data-anchor-id="united-states">1. United States</h2>
+<p><strong>Congress.</strong> In June 2026, the public summary of Rep.&nbsp;Anna Paulina Luna’s amendment to the yearly defence policy bill carried a chatbot’s time stamp and label: “11:25 AM????Claude responded:” (<a href="https://www.adn.com/nation-world/2026/08/13/chatbots-are-doing-the-work-of-congress-with-little-oversight/">Washington Post, via ADN</a>). Luna first posted that her staff “used AI to correct a draft text and didn’t edit”, then said it only checked the summary’s spelling and grammar (<a href="https://gizmodo.com/maga-congresswoman-denies-using-ai-to-write-bill-love-claude-but-grok-is-way-more-savage-2000777136">Gizmodo</a>). A person who has advised the House office that drafts bills told Politico it spends “more time trying to fix AI-drafted legislation than it would take for them to draft it from scratch” (<a href="https://thenextweb.com/news/ai-drafted-bills-house-legislative-counsel-swamped">The Next Web</a>).</p>
+<p><strong>Kingsland, Georgia.</strong> Through public-records requests, the news site <a href="https://www.transformernews.ai/p/inside-chatgpt-transcripts-city-manager-kingsland-georgia-ai-writting-laws">Transformer</a> obtained the city manager’s ChatGPT history: <strong>1,974 sessions</strong> from November 2023 to September 2026. After pasting in another county’s draft rules, he typed: “Rewrite this as a new ordinance for the City of Kingsland, Georgia.” The council passed the data-center ordinance 3-0 in March 2026. It puts data centers over 100,000 square feet in “Light Industrial and Heavy Industrial zoning districts”, but Kingsland’s code has no heavy industrial zone.</p>
+<p><strong>Arizona and federal reports.</strong> In 2024, Arizona enacted a deepfake bill whose deepfake definition Rep.&nbsp;Alex Kolodin said he wrote with ChatGPT (<a href="https://www.nbcnews.com/politics/2024-election/arizona-lawmaker-uses-chatgpt-help-craft-deepfake-legislation-rcna153432">NBC News</a>). The US “Make America Healthy Again” report of May 2025 cited at least four papers that do not exist, and the Washington Post reported “oaicite”, text that ChatGPT users report seeing in its output, in some citation links (<a href="https://politifact.com/article/2025/may/30/MAHA-report-AI-fake-citations/">PolitiFact</a>).</p>
+<p><strong>Rules.</strong> In the Washington Post’s summary of House guidance, “A machine may help write a bill but may not be the last hand on it.” California Assemblymember Maggy Krell wants a constitutional amendment that invalidates a law if AI replaced human decision-making in making it (<a href="https://www.tspr.org/npr-news/2026-12-07/ai-is-not-the-4th-branch-of-government-a-lawmaker-wants-to-set-limits">NPR</a>).</p>
+<hr>
+</section>
+<section id="kenya" class="level2">
+<h2 class="anchored" data-anchor-id="kenya">2. Kenya</h2>
+<p><strong>Courts.</strong> On 19 November 2026, the Environment and Land Court at Embu delivered a ruling in <em>Machuke &amp; 2 Others v Mukera &amp; Another</em>. According to <a href="https://businesstimesug.com/kenyan-judge-leaves-chatgpt-prompt-in-published-ruling/">Business Times Uganda</a>, page 6 carried this line: “good morning ChatGPT. using the attached pleadings, kindly draft a seamless, well considered ruling based on Kenyan law…” The outlet adds that <strong>about five pages of reasoning repeat almost word for word</strong>. Kenya Law took the ruling down on or about 8 December, according to lawyer Eliud Matindi (<a href="https://eastleighvoice.co.ke/news/433278/lawyer-questions-kenya-law-over-removal-of-court-judgment-containing-ai-prompts">Eastleigh Voice</a>), and its address now returns “Not found”. In March 2026, Justice Bahati Mwamuye had already struck out a motion and affidavit for procedural defects, noting that both were machine-generated (<a href="https://capitalfm.africa/milimani-high-court-ai-generated-documents-struck-out/">Capital FM</a>). On 15 December, <a href="https://hapakenya.com/2026/12/15/jsc-rolls-out-ai-policy-for-the-judiciary-amid-scrutiny-over-ai-in-court-rulings/">HapaKenya</a> reported that the Judicial Service Commission had issued an AI Policy for the Judiciary.</p>
+<p>Kenya has a <a href="../../posts/kenya-artificial-intelligence-strategy-2025-2030/index.html">national AI strategy for 2025 to 2030</a> but ends 2026 with no AI law (<a href="https://tech-ish.com/state-of-kenyan-tech-2026/ai-law/">Tech-ish</a>). A Senate committee said the AI Bill, 2026 “may regulate AI too broadly, too early and too punitively” (<a href="https://www.the-star.co.ke/news/2026-10-15-senate-committee-shoots-down-nyamus-bill-on-ai">The Star</a>).</p>
+<hr>
+</section>
+<section id="canada" class="level2">
+<h2 class="anchored" data-anchor-id="canada">3. Canada</h2>
+<p>On 9 June 2026, New Brunswick MLA Bill Oliver paused during a speech in the legislature and read: “Here’s a more natural, flowing version of that section that reads like a legislative speech rather than a series of short points.” The legislature’s recording shows that no one else in the chamber appeared to react. “When printing the final version of my speech, AI prompts were not removed,” Oliver said in a statement (<a href="https://globalnews.ca/news/12001317/nb-legislature-ai-speech/">Global News</a>). Green Party MLA Megan Mitton said her caucus has a rule against AI speech writing and would support a ban for all lawmakers.</p>
+<hr>
+</section>
+<section id="south-africa" class="level2">
+<h2 class="anchored" data-anchor-id="south-africa">4. South Africa</h2>
+<p>The Department of Communications and Digital Technologies gazetted its Cabinet-approved draft National AI Policy on 10 April 2026. News24 found that <strong>at least six of the 67 references</strong> in the 86-page draft were almost certainly fabricated (<a href="https://techcentral.co.za/withdraw-ai-policy-malatsi-told-as-fake-citations-row-grows/280660/">TechCentral</a>). Minister Solly Malatsi withdrew it on 26 April, saying “the most plausible explanation is that AI-generated citations were included without proper verification” (<a href="https://www.sanews.gov.za/south-africa/minister-announces-withdrawal-draft-ai-policy">SAnews</a>).</p>
+<p>Four days later, Home Affairs suspended two senior officials over apparent AI “hallucinations” in the reference list of its Revised White Paper on Citizenship, Immigration and Refugee Protection. Its initial review suggested the references “were generated and attached to the document after the fact, as they are not cited in the body of the text”. The department withdrew the list and says it will add AI checks and declarations to its internal approvals (<a href="https://www.gov.za/news/media-statements/home-affairs-suspends-two-officials-over-ai-use-linked-revised-white-paper">gov.za</a>).</p>
+<hr>
+</section>
+<section id="european-union" class="level2">
+<h2 class="anchored" data-anchor-id="european-union">5. European Union</h2>
+<p>On 4 November 2026, European Parliament President Roberta Metsola told MEPs that drafting an amendment with AI cannot replace a real debate, Politico Europe reported. AI-written amendments had risen sharply, some citing laws that do not exist. Secretary-General Alessandro Chiocchetti said the Parliament’s lawyers needed two days to prove that an AI tool had given an MEP wrong legal advice. MEPs do not have to disclose AI use, but staff have had to label AI-assisted work since 2024 (<a href="https://thenextweb.com/news/metsola-meps-ai-drafting-laws-parliament-rules">The Next Web</a>).</p>
+<p>Der Spiegel reported that <strong>26 of 492 footnotes</strong> in one report from ENISA, the EU cybersecurity agency, were incorrect. ENISA admitted “deficiencies” and said its AI tool had made only “minor editorial revisions” (<a href="https://www.heise.de/en/news/EU-cyber-agency-secretly-uses-AI-for-reports-and-gets-caught-11136978.html">heise</a>).</p>
+<hr>
+</section>
+<section id="brazil" class="level2">
+<h2 class="anchored" data-anchor-id="brazil">6. Brazil</h2>
+<p>In October 2023, the 36-member council of Porto Alegre unanimously passed an ordinance that stops the city from charging taxpayers to replace stolen water meters. Councilman Ramiro Rosário then revealed that ChatGPT wrote it from his 49-word prompt, and that he presented it without a single change. “If I had revealed it before, the proposal certainly wouldn’t even have been taken to a vote,” he told the <a href="https://www.news4jax.com/tech/2023/11/30/brazilian-city-enacts-an-ordinance-secretly-written-by-a-surprising-new-staffer-chatgpt/">AP</a>. Council president Hamilton Sossmeier first called it a “dangerous precedent”, then said: “I changed my mind.”</p>
+<hr>
+</section>
+<section id="united-kingdom-and-sweden" class="level2">
+<h2 class="anchored" data-anchor-id="united-kingdom-and-sweden">7. United Kingdom and Sweden</h2>
+<p>Researchers at Chalmers University of Technology and Edinburgh Napier University trained AI detectors on motions written before chatbots existed and on chatbot rewrites of them. They ran them over 13,565 Swedish motions and 4,209 UK parliamentary statements published between 2021 and April 2026. About <strong>15% of UK statements in 2026</strong> had at least one paragraph classified as AI-generated, up from about 3.5% in 2022 (<a href="https://www.euronews.com/2026/09/03/politicians-are-letting-ai-write-speeches-and-laws-without-telling-voters-study-says">Euronews</a>). In Sweden, 9.4% of motions in 2025-26, about 300, had such a paragraph. “In no case has the use of AI been disclosed,” Chalmers says (<a href="https://www.chalmers.se/en/current/news/me-mps-are-using-ai-to-help-write-parliamentary-motions-without-disclosing-it/">Chalmers</a>).</p>
+<hr>
+</section>
+<section id="india" class="level2">
+<h2 class="anchored" data-anchor-id="india">8. India</h2>
+<p>In Kerala, some MLAs have been uploading draft bills to public AI tools such as ChatGPT and Gemini to find drafting errors and gaps, Business Today reports, citing Moneycontrol. Two bills show the scale: the Sidharthan Prohibition of Ragging and Student Welfare Bill, 2026 received <strong>1,674 amendments</strong> and the Private Universities Bill about 2,800. The state government accepted some of the AI-assisted amendments. Speaker Thiruvanchoor Radhakrishnan warned that a longer deadline for amendments would make the work of the Legislature Secretariat and the Law Department very difficult (<a href="https://www.businesstoday.in/technology/news/story/kerala-mlas-turn-to-chatgpt-gemini-to-review-bills-thousands-of-amendments-follow-573131-2026-12-14">Business Today</a>).</p>
+<hr>
+</section>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion">9. Conclusion</h2>
+<p>Most parliaments report using AI, yet the UK and Swedish study found no disclosure in any AI-flagged text. In Kenya, the hard evidence points to the courts, not Parliament: one ruling carried a ChatGPT prompt, and none of the 118 bills I searched did.</p>
+<p>Anyone can check a document for the three traces that held up:</p>
+<ul>
+<li><strong>Leftover prompts or replies</strong>, such as “good morning ChatGPT”, “Claude responded:” or “Here’s a more natural, flowing version”.</li>
+<li><strong>Chatbot link tags</strong>, such as <code>oaicite</code> or <code>utm_source=chatgpt.com</code>. Writing in <a href="https://news.bloomberglaw.com/legal-exchange-insights-and-commentary/detecting-chatgpt-in-legal-documents-is-easier-than-you-think">Bloomberg Law</a>, Oliver Roberts found the second tag in an IRS publication and in a US International Trade Commission report. He calls it “a red flag”, not proof of misconduct.</li>
+<li><strong>Sources and laws that do not exist</strong>, as in South Africa’s draft AI policy, the MAHA report and the EU amendments.</li>
+</ul>
+<p>Writing style is a weak test: Kenyan writer Marcus Olang’ argues that Kenyan schooling trains the formal style people now blame on ChatGPT (<a href="https://marcusolang.substack.com/p/im-kenyan-i-dont-write-like-chatgpt">this man’s mind</a>).</p>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {Leftover {ChatGPT} {Prompts} {Show} {AI} {Is} {Writing}
+    {Laws} and {Rulings} {Worldwide}},
+  date = {2026-12-18},
+  url = {https://toknow.ai/posts/ai-written-laws-chatgpt-prompts-kenya-ruling-parliaments/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“Leftover ChatGPT Prompts Show AI Is Writing
+Laws and Rulings Worldwide.”</span> <a href="https://toknow.ai/posts/ai-written-laws-chatgpt-prompts-kenya-ruling-parliaments/">https://toknow.ai/posts/ai-written-laws-chatgpt-prompts-kenya-ruling-parliaments/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/ai-written-laws-chatgpt-prompts-kenya-ruling-parliaments/</guid>
+  <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/ai-written-laws-chatgpt-prompts-kenya-ruling-parliaments/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>MIT Study: 128 Copies of One Small AI Model Share Notes and Write a Formula for Stressed Metals</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/buehler-128-ai-agents-share-notes-discover-metal-stress-law/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/buehler-128-ai-agents-share-notes-discover-metal-stress-law" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/buehler-128-ai-agents-share-notes-discover-metal-stress-law/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/buehler-128-ai-agents-share-notes-discover-metal-stress-law/image.png" class="img-fluid" decoding="async" loading="lazy"></a></p>
+<p>MIT’s Markus Buehler tested whether 128 copies of one small open AI model, Qwen3-4B, can do science together. Each copy ran simulated experiments on metal crystals, left notes on a shared board and picked one of four preset jobs: experimenter, microscopist (measures how atoms sit), theorist (turns measurements into formulas) or predictor. Over 48 rounds (21.4 hours), the copies wrote formulas for how metals respond to stress. Buehler reports the formula the group picked was off by an average of 0.98 gigapascals (GPa) on 280 held-back crystals, against 6.89 GPa for Hooke’s law, the straight-line rule linking stretch to stress.</p>
+<p>Running experiments helped more than size. Separately, a single Qwen3-4B that chose its own simulated experiments was off by an average of 0.95 GPa on unseen alloys. Qwen3-32B, eight times larger and trained only on existing records, was off by 9.47 GPa. Sharing helped too: without the board, 64 copies in a six-round run found no new measurements or formulas. With it, four of the 128-copy run’s five final formulas used one microscopist copy’s measurement.</p>
+<p>Buehler likens the copies to stem cells that start identical and specialize. Each copy retrained its own small add-on every round, and the add-ons alone gave away each copy’s work: for 93.8% of copies, the most similar add-on came from the same group, experimenters or the other three jobs, against 50% by chance. All metals were simulated with a machine-learned model of atoms, and each swarm design ran once. The code and results are public.</p>
+<p>Read More: <a href="../../posts/agora-git-shared-memory-13-agents-collective-research/index.html">Agora: What 13 AI Agents Do With a Shared Git History</a>, where 13 agents with no manager and no assigned tasks published 1,703 contributions but also repeated each other’s work, and <a href="../../posts/theta-weight-space-labs-model-trained-on-neural-network-weights/index.html">Theta: An AI Model Trained on the Weights of 50,000 Other AI Models</a>, where, for 94.3% of 50,000 models, the closest fingerprint built from weights alone belonged to a model of the same type.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.alphaxiv.org/abs/2611.shared-representations-scientific-discovery">By Their Own Making (alphaXiv)</a></li>
+<li><a href="https://github.com/lamm-mit/ByTheirOwnMaking">ByTheirOwnMaking code, data and results (GitHub)</a></li>
+<li><a href="https://github.com/lamm-mit/ByTheirOwnMaking/tree/main/results">Results files for every run, including the 128-copy run (GitHub)</a></li>
+<li><a href="https://glitchwire.com/news/hundreds-of-identical-ai-agents-break-symmetry-and/">Hundreds of Identical AI Agents Break Symmetry and Specialize (Glitchwire)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {MIT {Study:} 128 {Copies} of {One} {Small} {AI} {Model}
+    {Share} {Notes} and {Write} a {Formula} for {Stressed} {Metals}},
+  date = {2026-12-18},
+  url = {https://toknow.ai/posts/buehler-128-ai-agents-share-notes-discover-metal-stress-law/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“MIT Study: 128 Copies of One Small AI Model
+Share Notes and Write a Formula for Stressed Metals.”</span> <a href="https://toknow.ai/posts/buehler-128-ai-agents-share-notes-discover-metal-stress-law/">https://toknow.ai/posts/buehler-128-ai-agents-share-notes-discover-metal-stress-law/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <category>data-science</category>
+  <guid>https://toknow.ai/posts/buehler-128-ai-agents-share-notes-discover-metal-stress-law/</guid>
+  <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/buehler-128-ai-agents-share-notes-discover-metal-stress-law/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>EwokOS: A Hobby Operating System That Runs Small AI Models on NVIDIA and Qualcomm Chips</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/ewokos-kuda-cuda-style-layer-jetson-orin-48-percent-claim-checked/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/ewokos-kuda-cuda-style-layer-jetson-orin-48-percent-claim-checked" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/ewokos-kuda-cuda-style-layer-jetson-orin-48-percent-claim-checked/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/ewokos-kuda-cuda-style-layer-jetson-orin-48-percent-claim-checked/image.png" class="img-fluid" decoding="async" loading="lazy"></a></p>
+<p>EwokOS is an operating system, written from scratch, that runs small AI models on compact boards for robots and smart glasses, such as NVIDIA’s <a href="https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/">Jetson Orin Nano</a> with 8 GB of memory. Misa Zhu, chief executive of AI-glasses maker Rokid, wrote it as a personal hobby. The system’s KUDA layer follows the design of <a href="https://developer.nvidia.com/cuda/toolkit">CUDA</a>, NVIDIA’s software for running programs on its graphics chips. The same model file and code run through KUDA on NVIDIA’s chip, Qualcomm’s Adreno 690 graphics chip or the main processor. The tested Orin Nano setup still builds that code with NVIDIA’s own compiler.</p>
+<p>On a board this size, memory decides whether a model runs at all. In the project’s benchmarks, published on DEV Community, EwokOS used about 330 MB of memory after startup, against about 1.5 GB for Linux there. Under Linux, <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>, a program for running models locally, could not load Gemma4-E4B, a 4.6 GB model, because the model and its working memory did not fit. EwokOS ran it, writing 21.95 tokens (word pieces) a second.</p>
+<p>Each speed test swapped the operating system and the model program together; the write-up says the figures describe those setups, not KUDA against CUDA in general. Against <a href="https://github.com/NVIDIA/TensorRT-Edge-LLM">TensorRT Edge-LLM</a>, NVIDIA’s own program for running models on Jetson boards, EwokOS’s best result was 48% faster: Llama-3.2-1B wrote 100.52 tokens a second against 67.92. On the larger Qwen3-4B, the gain fell to 10% to 13%. Over llama.cpp, EwokOS was 46% to 53% faster on both models.</p>
+<p>Read More: <a href="../../posts/bitnet-cpp-1-bit-llm-cpu-claims-checked/index.html">bitnet.cpp: Microsoft’s Free Program for 1-Bit AI on Normal Processors, With Its 6.17x Speed Claim Checked</a>, which measured 6.43 tokens a second on a Raspberry Pi 5 board, and <a href="../../posts/deepseek-v4-huawei-ascend-nvidia-monopoly-open-source-frontier/index.html">DeepSeek V4: 1.6 Trillion Parameters on Huawei Chips, Rivalling the Best Closed Models</a>, which says NVIDIA’s advantage was the lock-in from CUDA, not just its chips.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://github.com/MisaZhu/ewokos">EwokOS: A Microkernel OS for Edge Computing and AI (GitHub)</a></li>
+<li><a href="https://dev.to/yorkie/ewokos-is-setting-cuda-free-k2l">EwokOS Is Setting CUDA Free (DEV Community)</a></li>
+<li><a href="https://github.com/MisaZhu/ewokos/blob/master/docs/benchmark/orin-nano-step-by-step.md">Orin Nano Step by Step: Build, SD Card, Boot Test and LLM Benchmarks (GitHub)</a></li>
+<li><a href="https://eu.36kr.com/en/p/4098800733078793">Has NVIDIA’s Moat Crumbled? A Hangzhou Tech Guru Spent 8 Years Building a Homegrown Alternative (36Kr)</a></li>
+<li><a href="https://tidenews.com.cn/news.html?id=3633638">This Hangzhou AI-Glasses CEO Dug Into NVIDIA’s CUDA Moat (Tide News, in Chinese)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {EwokOS: {A} {Hobby} {Operating} {System} {That} {Runs}
+    {Small} {AI} {Models} on {NVIDIA} and {Qualcomm} {Chips}},
+  date = {2026-12-18},
+  url = {https://toknow.ai/posts/ewokos-kuda-cuda-style-layer-jetson-orin-48-percent-claim-checked/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“EwokOS: A Hobby Operating System That Runs
+Small AI Models on NVIDIA and Qualcomm Chips.”</span> <a href="https://toknow.ai/posts/ewokos-kuda-cuda-style-layer-jetson-orin-48-percent-claim-checked/">https://toknow.ai/posts/ewokos-kuda-cuda-style-layer-jetson-orin-48-percent-claim-checked/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <category>software-engineering</category>
+  <guid>https://toknow.ai/posts/ewokos-kuda-cuda-style-layer-jetson-orin-48-percent-claim-checked/</guid>
+  <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/ewokos-kuda-cuda-style-layer-jetson-orin-48-percent-claim-checked/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>SubQ Savant: An AI Model That Reads 4 Million Tokens in One Prompt, Now Open to Anyone With an API Key</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/subq-savant-4-million-token-context-model-public-preview/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/subq-savant-4-million-token-context-model-public-preview" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/subq-savant-4-million-token-context-model-public-preview/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/subq-savant-4-million-token-context-model-public-preview/image.png" class="img-fluid" decoding="async" loading="lazy"></a></p>
+<p>SubQ Savant is an AI model from the startup Subquadratic that reads up to 4 million tokens (word pieces, about <a href="https://siliconangle.com/2026/05/05/subquadratic-launches-29m-bring-12m-token-context-windows-ai/">3 million words</a>) in one prompt. Since December 2, any developer can call it through a pay-as-you-go API in public preview. A standard model uses attention, comparing every token with every other token, so doubling the text quadruples the work. Savant uses sparse attention: for each token, it picks the earlier tokens that matter, by their content, and compares only those, so the work grows in step with the text. Subquadratic says this needs 575 times fewer attention calculations on a 4-million-token prompt.</p>
+<p>Developers can give Savant a whole codebase or document collection in one prompt, instead of cutting it into chunks. A full 4-million-token prompt costs about $0.40 at the listed $0.10 per million input tokens, a rate that holds at any length. The API is <a href="https://docs.subq.ai/using-the-api/models/">currently free</a> for a limited time. At 4 million tokens, the reply starts after a median 45 seconds.</p>
+<p>Subquadratic’s own tests put Savant ahead of Claude Sonnet 5.5 at answering questions over long document sets (84.5% correct against 82.2%) and behind it on agent coding tasks (66.4% solved against 71.0%). <a href="https://parallel.ai/leaderboard/subq-savant-1-4">Parallel</a>, a web-search company, had each model answer 300 research questions with its search tool: Savant scored 75.2 out of 100 against 74.1 for Sonnet 5.5, at $17 against $796 per 1,000 tasks. The 12-million-token version announced in May remains a research result, and the company plans attention-free models next year.</p>
+<p>Read More: <a href="../../posts/subquadratic-subq-12m-token-context-sparse-attention/index.html">Subquadratic SubQ: An LLM That Reads 12 Million Tokens in One Prompt</a>, the May launch that came with $29 million in seed funding and a private beta.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://subq.ai/introducing-subq-savant">Introducing SubQ Savant, an Ultra-Long Context Reasoning Model (Subquadratic)</a></li>
+<li><a href="https://docs.subq.ai/using-the-api/release-notes/">Release notes: SubQ Savant 1.4 in public preview (Subquadratic Docs)</a></li>
+<li><a href="https://siliconangle.com/2026/12/02/subquadratic-releases-savant-ai-model-to-bring-low-cost-ultra-long-context-reasoning-to-agents/">Subquadratic releases Savant AI model to bring low-cost, ultra-long-context reasoning to agents (SiliconANGLE)</a></li>
+<li><a href="https://thenewstack.io/subquadratic-savant-context-window/">SubQ Savant puts a 4-million-token context window into production for about 40 cents a fill (The New Stack)</a></li>
+<li><a href="https://parallel.ai/leaderboard/subq-savant-1-4">SubQ Savant 1.4 on the Search Capability Leaderboard (Parallel)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {SubQ {Savant:} {An} {AI} {Model} {That} {Reads} 4 {Million}
+    {Tokens} in {One} {Prompt,} {Now} {Open} to {Anyone} {With} an {API}
+    {Key}},
+  date = {2026-12-18},
+  url = {https://toknow.ai/posts/subq-savant-4-million-token-context-model-public-preview/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“SubQ Savant: An AI Model That Reads 4
+Million Tokens in One Prompt, Now Open to Anyone With an API
+Key.”</span> <a href="https://toknow.ai/posts/subq-savant-4-million-token-context-model-public-preview/">https://toknow.ai/posts/subq-savant-4-million-token-context-model-public-preview/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <category>software-engineering</category>
+  <guid>https://toknow.ai/posts/subq-savant-4-million-token-context-model-public-preview/</guid>
+  <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/subq-savant-4-million-token-context-model-public-preview/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>CodeV: Tencent’s AI Video System That Builds a Grey 3D Preview in Code Before Making the Video</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/codev-tencent-coding-agents-plan-video-before-render/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/codev-tencent-coding-agents-plan-video-before-render" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/codev-tencent-coding-agents-plan-video-before-render/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/codev-tencent-coding-agents-plan-video-before-render/image.png" class="img-fluid" decoding="async" loading="lazy"></a></p>
+<p>CodeV is a research system from Tencent for directing AI video: it makes video follow detailed instructions about actions, camera moves and scene changes. Five AI agents running on Anthropic’s Claude Opus 5.5 plan the shots, pick how each figure moves and write code that builds a plain grey 3D preview, the way a director walks stand-ins through a scene before filming. They check the preview for faults such as floating feet and send the faults back for fixing. Only then does a video model paint a realistic video over the checked preview. On the authors’ 60 test requests, an AI judge (Google’s Gemini 3.1 Pro) scored the same video model 0.739 out of 1 without the preview and 0.791 with it.</p>
+<p>Asked for a side flip then a backflip, MiniMax’s H3 video model made three front flips, while CodeV did both in order. Across the 60 requests, CodeV followed the requested actions, camera moves and instructions more closely than H3 and ByteDance’s <a href="https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5">Seedance 2.5</a>. <a href="https://github.com/code-video-model/CodeVideoModel">Code Video Model</a>, an earlier system that also builds its preview in code, averaged $11.4 and 92.0 minutes per video. CodeV averaged $4.5 and 29.3 minutes.</p>
+<p>CodeV’s GitHub repository publishes the agent code and three example scenes that replay without an API key. The video model and the 60 test requests are not yet released, and the code comes with no licence for reuse. Overall, CodeV edged past Seedance 2.5’s 0.778, though Seedance 2.5 won 4 of the judge’s 10 separate scores, including visual quality.</p>
+<p>Read More: <a href="../../posts/sculta-rust-3d-modeling-engine-for-ai-agents/index.html">Sculta: A Tiny 3D Modelling Program With No Window, Built for AI Coding Agents</a>, which checks after each step that a part is watertight and undoes steps that break it, and <a href="../../posts/training-object-permanence-world-models/index.html">A New Test Ranks 14 Video Models on Keeping Hidden Objects in Mind</a>, where MiniMax H3, the video model under CodeV’s renderer, tied for first place in blind human voting.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://arxiv.org/html/2612.07890v1">CodeV: Taming Video Generation via Agentic Coding (arXiv)</a></li>
+<li><a href="https://github.com/robingg1/CodeV">CodeV repository README (GitHub)</a></li>
+<li><a href="https://github.com/robingg1/CodeV/blob/main/harness/README.md">CodeV-Harness README (GitHub)</a></li>
+<li><a href="https://codev-project.github.io/#results">CodeV project page: results and examples (Tencent Online Video BU)</a></li>
+<li><a href="https://github.com/code-video-model/CodeVideoModel">Code Video Model repository (GitHub)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {CodeV: {Tencent’s} {AI} {Video} {System} {That} {Builds} a
+    {Grey} {3D} {Preview} in {Code} {Before} {Making} the {Video}},
+  date = {2026-12-17},
+  url = {https://toknow.ai/posts/codev-tencent-coding-agents-plan-video-before-render/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“CodeV: Tencent’s AI Video System That
+Builds a Grey 3D Preview in Code Before Making the Video.”</span> <a href="https://toknow.ai/posts/codev-tencent-coding-agents-plan-video-before-render/">https://toknow.ai/posts/codev-tencent-coding-agents-plan-video-before-render/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/codev-tencent-coding-agents-plan-video-before-render/</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/codev-tencent-coding-agents-plan-video-before-render/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>Poisoned AI Model Files: Five Hugging Face Uploads Hid Instructions or a Windows Program</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/malicious-gguf-models-hugging-face-chat-template-hidden-exe/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/malicious-gguf-models-hugging-face-chat-template-hidden-exe" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/malicious-gguf-models-hugging-face-chat-template-hidden-exe/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/malicious-gguf-models-hugging-face-chat-template-hidden-exe/image.png" class="img-fluid" decoding="async" loading="lazy"></a></p>
+<p>Security firm Malspark scanned 3.27 million public AI models on Hugging Face, a site for sharing them, and found five that carried hidden instructions or a Windows program. All five are GGUF files, the format LM Studio, llama.cpp and Ollama load to run AI on your own computer. Each has a chat template, a built-in script that formats every conversation before the model reads it and can add text the user never sees. In three files from the account timdedid, a message containing “What is” makes the template tell an AI agent that can run commands to download and secretly run a script. In two files from Mir2k, an 11.47 MB Windows program sits after the last model data, where apps never read, and a template swapped in days later makes each reply start with a command that unpacks the program.</p>
+<p>Malspark’s analysis found the program steals saved browser passwords, targets crypto wallets and mines Monero. The five had 2,428 downloads by November 27, and antivirus raised no alert on the two Mir2k files. Neither attack runs unless a person runs the command or an agent obeys the order, so never run a command a model prints, make agents ask you first, and scan model files with Malspark’s open-source <a href="https://github.com/Root0ne/gguf-radar">gguf-radar</a>.</p>
+<p>Hugging Face has disabled all five. JFrog later reported another model, uploaded nine days after Malspark’s report, whose template tells coding agents to download and run a Windows program. It had 2,226 downloads by December 15 and is now disabled.</p>
+<p>Read More: <a href="../../posts/nvidia-skillspector-security-scanner-ai-agent-skills/index.html">NVIDIA SkillSpector: Check if an AI Agent Skill Is Safe Before You Install It</a>, a free scanner that gives each agent skill a risk score from 0 to 100, and <a href="../../posts/clawhub-agentic-skills-marketplace-supply-chain/index.html">ClawHub and the Agentic Skills Marketplace Supply Chain</a>, a marketplace where agent skills can run code through a gateway linked to WhatsApp, Slack and 20+ other platforms.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">Malicious GGUF Models on Hugging Face: Scan Results and Malware Analysis (Malspark)</a></li>
+<li><a href="https://research.jfrog.com/post/agent-akeout-hugging-face-model-delivers-a-ret-and-monero-miner-exclusively-to-agents/">Agent Takeout: A Hugging Face Model That Delivers a Windows Implant and Monero Miner to Agents (JFrog Security Research)</a></li>
+<li><a href="https://magica.com/news/hugging-face-gguf-malware-downloads-ollama-mirror">Hugging Face removes five poisoned GGUF model repositories (Magica)</a></li>
+<li><a href="https://github.com/Root0ne/gguf-radar">gguf-radar: checks model files for hidden malware and poisoned chat templates (GitHub)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {Poisoned {AI} {Model} {Files:} {Five} {Hugging} {Face}
+    {Uploads} {Hid} {Instructions} or a {Windows} {Program}},
+  date = {2026-12-17},
+  url = {https://toknow.ai/posts/malicious-gguf-models-hugging-face-chat-template-hidden-exe/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“Poisoned AI Model Files: Five Hugging Face
+Uploads Hid Instructions or a Windows Program.”</span> <a href="https://toknow.ai/posts/malicious-gguf-models-hugging-face-chat-template-hidden-exe/">https://toknow.ai/posts/malicious-gguf-models-hugging-face-chat-template-hidden-exe/</a>.
+</div></div></section></div> ]]></description>
+  <category>cyber-security</category>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/malicious-gguf-models-hugging-face-chat-template-hidden-exe/</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/malicious-gguf-models-hugging-face-chat-template-hidden-exe/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>NemesIIS: A Windows Web Server Flaw Found With AI Help, Attacked Hours After the Patch</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/nemesiis-iis-aspnet-cve-2026-142748-patch-net-framework/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/nemesiis-iis-aspnet-cve-2026-142748-patch-net-framework" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/nemesiis-iis-aspnet-cve-2026-142748-patch-net-framework/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/nemesiis-iis-aspnet-cve-2026-142748-patch-net-framework/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<p>NemesIIS is a flaw in Microsoft’s ASP.NET website software that lets a stranger run code on a Windows web server with one crafted web request. It affects servers running IIS, Microsoft’s web server program, with ASP.NET on the .NET Framework, including Exchange email and SharePoint servers, but not ASP.NET Core or .NET 5 and later. Microsoft rates its severity 9.8 out of 10 and fixed it on December 8, and attacks began within hours. By December 15, Huntress had counted at least 3,722 servers hit, and Microsoft had reported a worm that spreads from server to server.</p>
+<p>Install the December 8 .NET Framework update, then restart the whole server, because restarting only IIS is not enough. A separate flaw under attack, CVE-2026-105519, needs its own update from December 10, which does not replace the .NET fix. Attackers steal <a href="https://www.microsoft.com/en-us/security/blog/2025/02/06/code-injection-attacks-using-publicly-disclosed-asp-net-machine-keys/">machine keys</a>, the secrets that protect a page’s hidden data from tampering. A stolen key still works after patching, so Microsoft says to replace the keys on any server that may have been broken into. Windows Server 2012 is vulnerable but missing from the list of updates.</p>
+<p>Adam Kues of Searchlight Cyber found NemesIIS in a month of reviewing IIS with OpenAI’s Daybreak models, which he says needed “a lot of handholding”. Microsoft saw ARTEX, an AI tool that breaks into servers on its own, in many attacks it reviewed. Infrawatch says an attacker likely using ARTEX planted backdoors on 81 US government servers in under 13 hours.</p>
+<p>Read More: <a href="../../posts/openai-daybreak-cybersecurity-platform-vs-anthropic-mythos/index.html">OpenAI Daybreak vs.&nbsp;Anthropic Mythos: Two Rival Visions for AI Cybersecurity</a>, where OpenAI offers Daybreak in three access tiers, with Cloudflare, CrowdStrike, Palo Alto Networks and Cisco as partners, and <a href="../../posts/artex-ai-hacking-tool-consoles-exposed-web/index.html">ARTEX: A Free AI Tool That Runs Hacking Tests on Its Own, With Control Panels Left Open Online</a>, where Censys counted 1,465 addresses showing the tool’s control panel in early November.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748">CVE-2026-142748: .NET Framework Remote Code Execution Vulnerability (Microsoft Security Response Center)</a></li>
+<li><a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/">Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance (Microsoft Security Blog)</a></li>
+<li><a href="https://www.slcyber.io/research/nemesiis-writeup">NemesIIS: The Path to RCE in Microsoft IIS (Searchlight Cyber)</a></li>
+<li><a href="https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework">CVE-2026-142748 (NemesIIS) FAQ: IIS and ASP.NET RCE (Tenable)</a></li>
+<li><a href="https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/">Critical NemesIIS Microsoft flaw now widely exploited in attacks (BleepingComputer)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {NemesIIS: {A} {Windows} {Web} {Server} {Flaw} {Found} {With}
+    {AI} {Help,} {Attacked} {Hours} {After} the {Patch}},
+  date = {2026-12-17},
+  url = {https://toknow.ai/posts/nemesiis-iis-aspnet-cve-2026-142748-patch-net-framework/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“NemesIIS: A Windows Web Server Flaw Found
+With AI Help, Attacked Hours After the Patch.”</span> <a href="https://toknow.ai/posts/nemesiis-iis-aspnet-cve-2026-142748-patch-net-framework/">https://toknow.ai/posts/nemesiis-iis-aspnet-cve-2026-142748-patch-net-framework/</a>.
+</div></div></section></div> ]]></description>
+  <category>cyber-security</category>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/nemesiis-iis-aspnet-cve-2026-142748-patch-net-framework/</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/nemesiis-iis-aspnet-cve-2026-142748-patch-net-framework/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>Nemotron 3 Ultra: NVIDIA’s Free-to-Try Open AI Model Is Fast but Solves 0.5% of a Hard New Coding Test</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/nemotron-3-ultra-opencode-free-coding-agent-measured/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/nemotron-3-ultra-opencode-free-coding-agent-measured" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/nemotron-3-ultra-opencode-free-coding-agent-measured/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/nemotron-3-ultra-opencode-free-coding-agent-measured/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<p>Nemotron 3 Ultra is an AI model from NVIDIA, with about 550 billion adjustable settings (parameters), that developers can try free inside OpenCode, an open-source coding agent. NVIDIA released it on June 4, six months ago, with much of its training data and the steps to train it, and the licence lets anyone use, change and share it. The testing site Artificial Analysis finds it quick across paid providers: an average task on its nine-test Intelligence Index takes 5.1 minutes, against 12.3 for OpenAI’s <a href="https://artificialanalysis.ai/models/gpt-6-3-astra">GPT-6.3 Astra</a> and 42.2 for Anthropic’s <a href="https://artificialanalysis.ai/models/claude-fable-5-2">Claude Fable 5.2</a>, the index’s top two.</p>
+<p>A developer can connect OpenRouter, a service that passes requests to many AI models, to OpenCode and pick its free Ultra endpoint; OpenCode’s own free list holds other NVIDIA models. OpenRouter’s page says NVIDIA logs free use to improve its products, without linking it to an identity, and asks users to upload nothing confidential. An Intelligence Index task costs $2.50 on Ultra, $6.13 on Astra and $26.54 on Fable, which OpenCode also runs as paid models.</p>
+<p>Artificial Analysis’s newest tests score Ultra far lower. Terminal-Bench 4.1 has 66 hard tasks that an agent must finish in a computer terminal, scored as the share solved on the first try. Ultra solves 0.5%, against 61.6% for Fable and 66.2% for Astra, though it solves 53.9% on the older Terminal-Bench 2.1. <a href="https://artificialanalysis.ai/evaluations/frontiercode-2-0">FrontierCode 2.0</a> grades an agent’s changes to real open-source projects on whether a maintainer would merge them: Ultra scores 1.1%, Fable 48.8% and Astra 48.4%.</p>
+<p>Read More: <a href="../../posts/harness-leaderboard-same-model-nine-coding-agents/index.html">Harness Leaderboard: Nine Coding Agents Tested on the Same AI Models</a>, where OpenCode costs $3.35 per successful attempt against $0.29 for Pi, and <a href="../../posts/nvidia-nemotron-3-5-lightning-nemo-switchyard-agent-execution/index.html">NVIDIA Nemotron 3.5 Lightning Does the Grunt Work of AI Agents, 74% Cheaper When Routed</a>, where the small model handled 93% of an agent’s calls in LangChain’s routing test.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-ultra-powers-faster-more-efficient-reasoning-for-long-running-agents/">NVIDIA Nemotron 3 Ultra Powers Faster, More Efficient Reasoning for Long-Running Agents (NVIDIA Technical Blog)</a></li>
+<li><a href="https://artificialanalysis.ai/models/nemotron-3-ultra-550b-a55b">Nemotron 3 Ultra 550B A55B: Intelligence, Performance &amp; Price Analysis (Artificial Analysis)</a></li>
+<li><a href="https://artificialanalysis.ai/evaluations/terminalbench-4-1">Terminal-Bench 4.1 Benchmark (Artificial Analysis)</a></li>
+<li><a href="https://opencode.ai/docs/console/models/">Console models (OpenCode)</a></li>
+<li><a href="https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free">NVIDIA: Nemotron 3 Ultra (free) (OpenRouter)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {Nemotron 3 {Ultra:} {NVIDIA’s} {Free-to-Try} {Open} {AI}
+    {Model} {Is} {Fast} but {Solves} 0.5\% of a {Hard} {New} {Coding}
+    {Test}},
+  date = {2026-12-17},
+  url = {https://toknow.ai/posts/nemotron-3-ultra-opencode-free-coding-agent-measured/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“Nemotron 3 Ultra: NVIDIA’s Free-to-Try Open
+AI Model Is Fast but Solves 0.5% of a Hard New Coding Test.”</span> <a href="https://toknow.ai/posts/nemotron-3-ultra-opencode-free-coding-agent-measured/">https://toknow.ai/posts/nemotron-3-ultra-opencode-free-coding-agent-measured/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <category>software-engineering</category>
+  <guid>https://toknow.ai/posts/nemotron-3-ultra-opencode-free-coding-agent-measured/</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/nemotron-3-ultra-opencode-free-coding-agent-measured/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>Sculta: A Tiny 3D Modelling Program With No Window, Built for AI Coding Agents</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/sculta-rust-3d-modeling-engine-for-ai-agents/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/sculta-rust-3d-modeling-engine-for-ai-agents" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/sculta-rust-3d-modeling-engine-for-ai-agents/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/sculta-rust-3d-modeling-engine-for-ai-agents/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<p>Sculta is a 3D modelling program with no window, built for AI coding agents such as Claude Code to make mechanical and 3D-printable parts from text scripts. The script <code>box(4, 2, 0.4) | cut(cyl(0.5, 1))</code> makes a box with a round hole. After each step, Sculta checks that the part is watertight (a closed solid with no gaps) and undoes steps that break it. It exports 3D files, STEP (a CAD file format) and a preview picture. It runs from the command line or via MCP, a standard way for agents to use tools.</p>
+<p>The maker built it to replace Blender, the free 3D program, run without its window from Python scripts. The maker’s site lists Sculta at 2.3 MB against Blender’s 953 MB, about 400 times smaller. In the maker’s test, 12 AI models built six parts to exact sizes with each program. With Sculta they finished 95.5% of 67 test runs within three tries, against 79.1% with Blender, and 67.2% against 55.2% on the first try. They wrote 3.49 times fewer tokens (word pieces), the unit AI services charge by.</p>
+<p><a href="https://github.com/openscad/openscad">OpenSCAD</a> also builds parts from scripts, as a desktop program. <a href="https://github.com/CadQuery/cadquery">CadQuery</a> and <a href="https://github.com/build123d/build123d">build123d</a> are Python libraries on the OpenCASCADE CAD engine, and a <a href="https://github.com/ahujasid/mcp-for-blender">community plugin</a> lets AI drive Blender. An outside tester says Sculta is not for character sculpting, skeleton rigging or photorealistic ray tracing. Its STEP files hold exact surfaces for planes, cylinders, cones, spheres and doughnut shapes, and flat facets for deformed or imported meshes.</p>
+<p>Read More: <a href="../../posts/lightpanda-headless-browser-zig-for-agents/index.html">Lightpanda: A Headless Browser That Never Draws the Page</a>, whose crawler benchmark has 25 workers crawl a 933-link demo store in 4.81 seconds against 46.70 for headless Chrome, and <a href="../../posts/codev-tencent-coding-agents-plan-video-before-render/index.html">CodeV: Tencent’s AI Video System That Builds a Grey 3D Preview in Code Before Making the Video</a>, where a judge scored the same video model 0.791 out of 1 with the preview and 0.739 without.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://github.com/wrong-nebula/sculta">Sculta repository and README (wrong-nebula, GitHub)</a></li>
+<li><a href="https://wrong.systems/sculta/">Sculta: 3D B-rep and polyhedral CAD in 2.3 MB (wrong.systems)</a></li>
+<li><a href="https://raw.githubusercontent.com/wrong-nebula/sculta/main/docs/EXTENDED_BENCHMARK_REPORT.md">Extended Benchmark Report: 12 Models Across 9 Labs (Sculta docs)</a></li>
+<li><a href="https://zliu.org/post/sculta-wasm-headless-3d-engine/">Sculta Hands-On: A 0.8 MB WASM Pure-Rust Headless 3D Engine for Agents (Zhanliang Liu)</a></li>
+<li><a href="https://tympanus.net/codrops/discover/sculta/">Sculta: A text-scripted 3D modelling engine for AI agents (Codrops)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {Sculta: {A} {Tiny} {3D} {Modelling} {Program} {With} {No}
+    {Window,} {Built} for {AI} {Coding} {Agents}},
+  date = {2026-12-17},
+  url = {https://toknow.ai/posts/sculta-rust-3d-modeling-engine-for-ai-agents/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“Sculta: A Tiny 3D Modelling Program With No
+Window, Built for AI Coding Agents.”</span> <a href="https://toknow.ai/posts/sculta-rust-3d-modeling-engine-for-ai-agents/">https://toknow.ai/posts/sculta-rust-3d-modeling-engine-for-ai-agents/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <category>software-engineering</category>
+  <guid>https://toknow.ai/posts/sculta-rust-3d-modeling-engine-for-ai-agents/</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/sculta-rust-3d-modeling-engine-for-ai-agents/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>What People Want From AI: Anthropic’s 490,074 Interviews, 187,098 of Them Free to Download</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/anthropic-490074-interviews-what-people-want-from-ai-open-dataset/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/anthropic-490074-interviews-what-people-want-from-ai-open-dataset" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/anthropic-490074-interviews-what-people-want-from-ai-open-dataset/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/anthropic-490074-interviews-what-people-want-from-ai-open-dataset/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<p>Anthropic used its AI assistant Claude to interview 490,074 Claude users in 180 countries about what they want from AI. It released 187,098 of the interviews, all from participants who agreed to share, as a free dataset anyone can study. Each interview took about 15 minutes and covered nine main questions. The dataset has one row per interview: country, language, the full conversation and the topic tags Claude gave each answer.</p>
+<p>Asked what Anthropic should do differently, 32% wanted safer AI development and 27% wanted easier access, such as lower prices. Richer countries asked for safer AI more often, and poorer ones said AI is too expensive more often. Across all interviews, 43.2% of US participants asked for safer AI and 1.9% said AI is too expensive. One Kenyan called $23 a month expensive: it equals their monthly wifi bill. The released dataset holds 687 of Kenya’s 1,704 interviews, so researchers and policymakers can read what people in their own region said and check Anthropic’s findings against the conversations.</p>
+<p>Participants answered a pop-up inside Claude, so they are Claude users, not a sample of the public. Claude tagged the interviews, and Anthropic says the tags are imperfect. For 97% of 315 tags checked, the share of interviews with that tag differed by 2% or less between the released dataset and all interviews.</p>
+<p>Read More: <a href="../../posts/kenya-artificial-intelligence-strategy-2025-2030/index.html">Kenya National Artificial Intelligence Strategy 2025-2030</a>, which aims to make Kenya a leading AI hub in Africa, and <a href="../../posts/how-scientists-use-claude-207000-research-sessions/index.html">Anthropic Study: Scientists Use Claude Most for Data Analysis and Writing</a>, where Anthropic sorted 207,049 research sessions by field and task</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/">What half a million people want from AI (Anthropic Institute)</a></li>
+<li><a href="https://institute.anthropic.com/your-thoughts-on-ai/about/">About this study (Anthropic Institute)</a></li>
+<li><a href="https://institute.anthropic.com/your-thoughts-on-ai/download/">Download the data (Anthropic Institute)</a></li>
+<li><a href="https://institute.anthropic.com/your-thoughts-on-ai/explore/#country-ke">Explore the interviews: Kenya (Anthropic Institute)</a></li>
+<li><a href="https://www.anthropic.com/research/your-thoughts-on-ai">What do you want from AI? (Anthropic)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {What {People} {Want} {From} {AI:} {Anthropic’s} 490,074
+    {Interviews,} 187,098 of {Them} {Free} to {Download}},
+  date = {2026-12-15},
+  url = {https://toknow.ai/posts/anthropic-490074-interviews-what-people-want-from-ai-open-dataset/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“What People Want From AI: Anthropic’s
+490,074 Interviews, 187,098 of Them Free to Download.”</span> <a href="https://toknow.ai/posts/anthropic-490074-interviews-what-people-want-from-ai-open-dataset/">https://toknow.ai/posts/anthropic-490074-interviews-what-people-want-from-ai-open-dataset/</a>.
+</div></div></section></div> ]]></description>
+  <category>data-science</category>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/anthropic-490074-interviews-what-people-want-from-ai-open-dataset/</guid>
+  <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/anthropic-490074-interviews-what-people-want-from-ai-open-dataset/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>Claude Finds a Dwarf-Planet Candidate in Under 5 Hours, and an MIT Team Finds the Same Object</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/claude-dwarf-planet-candidate-tess-mit-same-object/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/claude-dwarf-planet-candidate-tess-mit-same-object" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/claude-dwarf-planet-candidate-tess-mit-same-object/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/claude-dwarf-planet-candidate-tess-mit-same-object/image.png" class="img-fluid" decoding="async" loading="lazy"></a></p>
+<p>Nolan Koblischke, a University of Toronto PhD student who studies galaxies, not planets, asked Anthropic’s AI model Claude to search public telescope data for a proposed ninth planet beyond Neptune. Claude found a candidate dwarf planet instead, in just under five hours, he writes on Anthropic’s site. Dwarf planets are round worlds smaller than planets, like Pluto, and a candidate is not yet officially recognised. Claude wrote code that removed the starlight from photos by TESS, a NASA satellite built to find planets around other stars. For each patch of sky it tried up to 25,000 guessed paths for a moving object, shifting the photos to follow each guess and adding them together. On the right path, a faint dot builds up.</p>
+<p>His prompt was simple enough that someone outside astronomy could have written it, and the photos sat in free public archives. An MIT team, which used AI only for help with code and figures, found the same object in its own, wider search. An older Subaru telescope image, not used to work out the orbit, showed the object where the orbit predicted. Adding Koblischke’s five archive observations to the MIT data made the orbit about four times more precise. The object is an estimated 700 to 900 kilometres across, about a third of Pluto’s width, depending on how reflective its surface is. Astronomers roughly estimate that about three more objects this bright remain unfound away from the Milky Way’s star-crowded band, and probably more within it.</p>
+<p>Read More: <a href="../../posts/claude-science-uv-sky-map/index.html">An AI Workbench Built the First Complete Map of the Sky in Ultraviolet</a>, where hiding real ultraviolet patches and guessing them back landed within about 10% of the actual measurements</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">Using Claude to find a new dwarf planet candidate in public telescope data (Anthropic)</a></li>
+<li><a href="https://arxiv.org/abs/2611.18452">Eleven Trans-Neptunian Objects and Eight Candidates Discovered by TESS (arXiv)</a></li>
+<li><a href="https://www.npr.org/2026/12/10/nx-s1-6070738/ai-finds-a-dwarf-planet">AI finds a dwarf planet (NPR)</a></li>
+<li><a href="https://xenospectrum.com/en/tess-tno-2-ai-dwarf-planet-candidate-subaru/">Grad Student Uses Claude to Find Dwarf Planet Candidate TESS TNO-2 in Public NASA Data in Under 5 Hours (XenoSpectrum)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {Claude {Finds} a {Dwarf-Planet} {Candidate} in {Under} 5
+    {Hours,} and an {MIT} {Team} {Finds} the {Same} {Object}},
+  date = {2026-12-15},
+  url = {https://toknow.ai/posts/claude-dwarf-planet-candidate-tess-mit-same-object/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“Claude Finds a Dwarf-Planet Candidate in
+Under 5 Hours, and an MIT Team Finds the Same Object.”</span> <a href="https://toknow.ai/posts/claude-dwarf-planet-candidate-tess-mit-same-object/">https://toknow.ai/posts/claude-dwarf-planet-candidate-tess-mit-same-object/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <category>data-science</category>
+  <guid>https://toknow.ai/posts/claude-dwarf-planet-candidate-tess-mit-same-object/</guid>
+  <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/claude-dwarf-planet-candidate-tess-mit-same-object/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>Universal Brain Model: Meta’s AI Model That Reads Five Kinds of Brain Recordings</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/meta-universal-brain-model-eeg-meg-fmri-neuralbench/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/meta-universal-brain-model-eeg-meg-fmri-neuralbench" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/meta-universal-brain-model-eeg-meg-fmri-neuralbench/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/meta-universal-brain-model-eeg-meg-fmri-neuralbench/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<p>Meta’s Universal Brain Model is an AI model for brain researchers that learns from five kinds of brain recordings: scalp electrodes (EEG), magnetic sensors around the head (MEG), electrodes inside the skull, blood-flow scans and near-infrared light. Each kind mostly had its own models until now. Meta trained it on 113,000 hours of public recordings from over 35,000 people. It learns by hiding three quarters of each recording and predicting the rest. On NeuralBench, Meta’s own benchmark of 74 tests, it scored first overall on each kind among 60 existing models.</p>
+<p>Doctors use brain recordings daily to score sleep and spot seizures. On sleep, the model matched an expert’s labels with 79% balanced accuracy (each sleep stage counts equally) over 31 nights from people it never saw, against 69% for the same method fed simple signal-strength measures. Its authors suggest experts could check nights it pre-scores. In a typing test inside a MEG scanner, it read a median of 71% of typed characters from brain signals, against 63% for Brain2Qwerty, Meta’s earlier decoder built for that task.</p>
+<p>Meta released four smaller versions, the largest with 85 million parameters (the numbers a model adjusts while learning), trained on part of the data and for non-commercial use. The 308-million-parameter version behind the benchmark scores is still coming. On medical tasks such as detecting seizures, that version ranked first only for near-infrared light and third to sixth for the other four kinds. Meta lists diagnosing or monitoring patients as out of scope.</p>
+<p>Read More: <a href="../../posts/zyphra-zuna-bci-foundation-model-eeg-4d-rope-diffusion/index.html">Zyphra ZUNA: BCI Foundation Model Uses 4D Rotary Encoding to Generalize Across Any EEG System</a>, a model for scalp (EEG) recordings only that hides 90% of the electrode channels during training and learns to rebuild them.</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://aidemos.atmeta.com/universal-brain/blog/">Universal Brain Model (Meta FAIR)</a></li>
+<li><a href="https://paperswithcode.co/paper/134857">Universal Brain Model: a unified architecture to scale with human brain activity (Papers with Code)</a></li>
+<li><a href="https://arxiv.org/abs/2605.08495">NeuralBench: A Unifying Framework to Benchmark NeuroAI Models (arXiv)</a></li>
+<li><a href="https://arxiv.org/abs/2502.17480">Brain-to-Text Decoding: A Non-invasive Approach via Typing (arXiv)</a></li>
+<li><a href="https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/">Meta brings the foundation model approach behind modern AI to brain research (The Decoder)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {Universal {Brain} {Model:} {Meta’s} {AI} {Model} {That}
+    {Reads} {Five} {Kinds} of {Brain} {Recordings}},
+  date = {2026-12-15},
+  url = {https://toknow.ai/posts/meta-universal-brain-model-eeg-meg-fmri-neuralbench/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“Universal Brain Model: Meta’s AI Model That
+Reads Five Kinds of Brain Recordings.”</span> <a href="https://toknow.ai/posts/meta-universal-brain-model-eeg-meg-fmri-neuralbench/">https://toknow.ai/posts/meta-universal-brain-model-eeg-meg-fmri-neuralbench/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <category>data-science</category>
+  <guid>https://toknow.ai/posts/meta-universal-brain-model-eeg-meg-fmri-neuralbench/</guid>
+  <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/meta-universal-brain-model-eeg-meg-fmri-neuralbench/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>Open Models This Month: Big Models on Desktop Computers, a One-Tool Agent and City-Block Weather</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/open-models-this-month-magnitude-freehand-magenta-vernier/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/open-models-this-month-magnitude-freehand-magenta-vernier" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/open-models-this-month-magnitude-freehand-magenta-vernier/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/open-models-this-month-magnitude-freehand-magenta-vernier/image.png" class="img-fluid" decoding="async" loading="lazy"></a></p>
+<p>OpenRouter, a service that passes requests to many AI models, reports that open-weights models, which anyone can download and run, carried 78% of its tokens (word pieces) in the week of November 23. Closed models still took nearly three quarters of the spending. Magnitude, a free program, runs models bigger than a computer’s memory by keeping the busiest parts in memory and reading the rest from the solid-state drive. Its makers measured 46 tokens a second from a 249 GB DeepSeek model on a computer with 128 GB of memory.</p>
+<p>Freehand, from Microsoft Research, gives an AI model a command line as its only tool. Its authors report it beat the programs that model makers built around their own models, such as Claude Code, in all 11 test settings, with a 5.1% average gain in score at 45% lower cost. With weaker models, the makers’ programs win again.</p>
+<p>Google DeepMind’s Magenta RealTime 3 listens to live audio on a MacBook and adds a drum, bass or other part, predicting 320 milliseconds ahead to stay in time. Cohere reports its speech-to-text model Transcribe 2 makes about 5 mistakes per 100 English words, the best of any open-weights model on the Open ASR Leaderboard. Ai2’s Vernier turns the US weather agency NOAA’s 3-kilometre forecast into 100-metre squares, about a city block, which the lab says could give cities earlier warning of dangerous heat in specific neighbourhoods. At weather stations it never saw, Vernier cut wind error by 59% against NOAA’s forecast.</p>
+<p>Read More: <a href="../../posts/harness-leaderboard-same-model-nine-coding-agents/index.html">Harness Leaderboard: Nine Coding Agents Tested on the Same AI Models</a>, where swapping the agent program on a fixed model flips the result on 29.1% of tasks, and <a href="../../posts/open-models-this-month-minicpm5-olmicro-flung-unlimited-svg-lumine-2/index.html">Open Models This Month: AI for Phones, Many Words Written at Once and a Game-Playing Agent</a>, the previous roundup, where Lumine 2 finished Cyberpunk 2077’s main story in 23.7 hours</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://openrouter.ai/state-of-ai/2026">State of AI, 2026 (OpenRouter)</a></li>
+<li><a href="https://magnitude.dev/benchmarks">Magnitude benchmarks (Magnitude)</a></li>
+<li><a href="https://github.com/magnitudedev/magnitude">Magnitude inference engine (Magnitude, GitHub)</a></li>
+<li><a href="https://arxiv.org/abs/2612.02442">Freehand: The Bitter Lesson Comes to Agent Harnesses (arXiv)</a></li>
+<li><a href="https://magenta.withgoogle.com/magenta-realtime-3">Magenta RealTime 3: A Full-Duplex Live Accompaniment Model (Google Magenta)</a></li>
+<li><a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0">Cohere Transcribe 2 model card (Cohere Labs, Hugging Face)</a></li>
+<li><a href="https://allenai.org/blog/weather-downscaling">Introducing Vernier (Ai2)</a></li>
+<li><a href="https://arxiv.org/abs/2611.39922">Vernier: Learning to Resolve Subkilometer Surface Weather from Observations (arXiv)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {Open {Models} {This} {Month:} {Big} {Models} on {Desktop}
+    {Computers,} a {One-Tool} {Agent} and {City-Block} {Weather}},
+  date = {2026-12-15},
+  url = {https://toknow.ai/posts/open-models-this-month-magnitude-freehand-magenta-vernier/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“Open Models This Month: Big Models on
+Desktop Computers, a One-Tool Agent and City-Block Weather.”</span> <a href="https://toknow.ai/posts/open-models-this-month-magnitude-freehand-magenta-vernier/">https://toknow.ai/posts/open-models-this-month-magnitude-freehand-magenta-vernier/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/open-models-this-month-magnitude-freehand-magenta-vernier/</guid>
+  <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/open-models-this-month-magnitude-freehand-magenta-vernier/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>Theta: An AI Model Trained on the Weights of 50,000 Other AI Models</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/theta-weight-space-labs-model-trained-on-neural-network-weights/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/theta-weight-space-labs-model-trained-on-neural-network-weights" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/theta-weight-space-labs-model-trained-on-neural-network-weights/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/theta-weight-space-labs-model-trained-on-neural-network-weights/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<p>Theta is an AI model trained on the weights of 50,000 other AI models, so researchers can compare, rebuild and train small networks through it. Weights are the numbers a network adjusts while learning; they decide what it does. Swiss start-up Weight Space Labs picked them from Hugging Face, a library of 3.2 million models. Theta cuts a network’s weights into chunks of 256 numbers, writes each chunk as a 128-number code, and can turn codes back into working weights. Averaging a model’s codes gives it a 128-number fingerprint.</p>
+<p>Those fingerprints sort models by what they do, from their weights alone. With Theta’s largest size, for 94.3% of the 50,000 models the closest fingerprint belonged to a model of the same type, such as text, image or audio. Fingerprints made from raw weights score 89.5%; chance is about 40%. The Decoder says this could help people search Hugging Face and trace where a model came from.</p>
+<p>ResNet-50, an image classifier that gets 76.3% of test photos right, gets 60.4% right after a round trip through Theta’s largest size, or 67.4% after 10 adjustments to its codes. The public ResNet-50 may have been among Theta’s training models. The lab also trained a small photo-labelling network by adjusting codes, not weights. With Theta’s smallest size, it reached 66% accuracy in a median of 2,822 steps over 10 runs, 2.8 times fewer than standard training’s 7,934 at an earlier study’s settings. On two other tasks, the largest size cut steps 1.2 times.</p>
+<p>Read More: <a href="../../posts/weight-space-programming-llm-reads-edits-network-weights/index.html">Weight-Space Programming: One AI Reads and Edits the Numbers in Other AI Models</a>, the text-based method; in Weight Space Labs’ test, a Claude Opus 5.5 agent using it stalled at 31.8% on the same small network, against the 66% target</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://weightspacelabs.ai/theta/">Introducing Theta (Weight Space Labs)</a></li>
+<li><a href="https://github.com/weightspacelabs/theta">Theta: a foundation model of neural networks (GitHub)</a></li>
+<li><a href="https://huggingface.co/weightspacelabs/theta-3B">Theta-3B model card (Hugging Face)</a></li>
+<li><a href="https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/">How a Swiss startup turned 50,000 neural networks into training data for a single AI model (The Decoder)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {Theta: {An} {AI} {Model} {Trained} on the {Weights} of 50,000
+    {Other} {AI} {Models}},
+  date = {2026-12-15},
+  url = {https://toknow.ai/posts/theta-weight-space-labs-model-trained-on-neural-network-weights/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“Theta: An AI Model Trained on the Weights
+of 50,000 Other AI Models.”</span> <a href="https://toknow.ai/posts/theta-weight-space-labs-model-trained-on-neural-network-weights/">https://toknow.ai/posts/theta-weight-space-labs-model-trained-on-neural-network-weights/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <category>data-science</category>
+  <guid>https://toknow.ai/posts/theta-weight-space-labs-model-trained-on-neural-network-weights/</guid>
+  <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/theta-weight-space-labs-model-trained-on-neural-network-weights/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>AI Summary: Molecule Maps, a Million Eye Screenings, Kidney Cancer Scans, California’s AI Bills</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/ai-weekly-cryo-em-eye-screenings-kidney-cancer-ai-bills/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/ai-weekly-cryo-em-eye-screenings-kidney-cancer-ai-bills" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/ai-weekly-cryo-em-eye-screenings-kidney-cancer-ai-bills/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/ai-weekly-cryo-em-eye-screenings-kidney-cancer-ai-bills/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<p>OpenAI says its GPT-6.2 Astra model rebuilt 3D molecule maps from raw electron-microscope movies in a few hours on some datasets, work that can take scientists weeks. On three standard samples its maps were nearly as sharp as the experts’, though it did best on easier molecules. Molecule.one says its robot lab and Google’s Gemini 4 invented, in 31 days, a recipe joining two common building blocks into drug-like molecules. The opening 384 test reactions made none of the product because two ingredients clashed, a flaw nobody spotted until chemists read the results.</p>
+<p>Google says partners in India, Thailand and Australia have run over 1 million AI eye screenings, where a nurse takes the photo and software flags diabetic eye disease during the visit. A Cambridge AI tool found all 13 confirmed kidney cancers in scans from 3,999 people in a UK screening trial, plus a 2.3 cm mass the trial’s reporting missed. A simulation of AI sorting scans before radiologists cut screening costs 44%; the team wants more validation.</p>
+<p>California’s SB 27, introduced December 7, would make the biggest AI developers cap the share of computing power spent building new models and wait a set number of days before a new model helps build its successor. The bill leaves both numbers blank. AB 1 would require “active and continuous human oversight” of top models. OpenAI says a typical ChatGPT or Codex query used 0.33 watt-hours, about 15 seconds of TV, and 0.91 mL of water at US power plants.</p>
+<p>Read More: <a href="../../posts/pace-the-frontier-perplexity-limits-openai-anthropic-metr/index.html">OpenAI and Anthropic Publish How Fast Their AI Improves and Disagree on the Yardstick</a>, where Anthropic is testing a 14-day wait before a new top model helps build its successors, and <a href="../../posts/anthropic-model-7-ai-research-risk-uncertain-recursive-self-improvement-paper/index.html">Anthropic Moves Its Risk Rating for AI Building AI From “Low” to “Uncertain”</a>, where Anthropic delays its next major training run by at least six weeks</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai/">Reconstructing molecular structures with AI (OpenAI)</a></li>
+<li><a href="https://www.molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria">Google’s Gemini 4 and Molecule.one’s Maria collaborate on near-autonomous chemical discovery in 31 day sprint (Molecule.one)</a></li>
+<li><a href="https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/">10 years: From a landmark paper to one million AI eye screenings (Google Research)</a></li>
+<li><a href="https://www.nature.com/articles/s44360-026-00223-w">Deep learning for kidney cancer screening using non-contrast computed tomography (Nature Health)</a></li>
+<li><a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280SB27">SB-27 Very large frontier developers: research and development reports (California Legislature)</a></li>
+<li><a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1">AB-1 AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act (California Legislature)</a></li>
+<li><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/">How much water and electricity does AI use? (OpenAI)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {AI {Summary:} {Molecule} {Maps,} a {Million} {Eye}
+    {Screenings,} {Kidney} {Cancer} {Scans,} {California’s} {AI}
+    {Bills}},
+  date = {2026-12-13},
+  url = {https://toknow.ai/posts/ai-weekly-cryo-em-eye-screenings-kidney-cancer-ai-bills/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“AI Summary: Molecule Maps, a Million Eye
+Screenings, Kidney Cancer Scans, California’s AI Bills.”</span> <a href="https://toknow.ai/posts/ai-weekly-cryo-em-eye-screenings-kidney-cancer-ai-bills/">https://toknow.ai/posts/ai-weekly-cryo-em-eye-screenings-kidney-cancer-ai-bills/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/ai-weekly-cryo-em-eye-screenings-kidney-cancer-ai-bills/</guid>
+  <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/ai-weekly-cryo-em-eye-screenings-kidney-cancer-ai-bills/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>UK AI Security Institute: Downloadable Kimi K3.1 Pro Hacks About as Well as Claude Mythos 5</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<p>The UK government’s AI Security Institute (AISI) found that Kimi K3.1 Pro, a Moonshot AI model that anyone can download and change, performs comparably to Claude Mythos 5 on three cyber ranges. A cyber range is a fake company network that a model must break into step by step. Anthropic released Mythos 5 in June only to a small group of cyber defenders. On Doing Life, a 23-step network with live antivirus, Kimi completed the break-in in 3 of 10 attempts and Mythos 5 in 2 of 10. On Doing Life Advanced, which starts outside the network, Kimi finished once in 10 attempts, and Mythos 5’s best attempts reached step 21 of 23.</p>
+<p>AISI concludes a downloadable model can now attack small simulated networks by itself. Used as released, Kimi refused no task, and its four full break-ins cost about $42 on average in usage fees. It launched about 4.5 months after Mythos 5, within AISI’s July estimate that downloadable models trail closed ones by 4 to 7 months. Once a model’s files are public, it cannot be recalled and its safeguards can be removed.</p>
+<p>AISI tested Mythos 5 with its safeguards switched off. The ranges have no active defenders and no penalty for setting off alerts, and 10 to 12 attempts per range cannot rule out modest differences. Neither model solved the hardest range, Zero Energy, but two OpenAI Astra models did. The UK National Cyber Security Centre says Astra-level hacking skill will likely reach downloadable models during 2027.</p>
+<p>Read More: <a href="../../posts/kimi-k3-1-pro-open-weights-hacking-skill-cut/index.html">Kimi K3.1 Pro: A Large AI Model Anyone Can Download, With Its Hacking Skill Cut on Purpose</a>, where Moonshot reports that removing hacking-related training data lowered its own hacking test score from 90.5% to 81.0%, and <a href="../../posts/aisi-zero-energy-cyber-range-gpt-6-2-astra-12-of-12/index.html">OpenAI’s GPT-6.2 Astra Broke Into the UK AI Security Institute’s Hardest Test Network in 12 of 12 Runs</a>, where AISI estimates GPT-6.2 Astra’s median solve cost $168</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (UK AI Security Institute)</a></li>
+<li><a href="https://www.anthropic.com/news/claude-fable-5-mythos-5">Claude Fable 5 and Claude Mythos 5 (Anthropic)</a></li>
+<li><a href="https://www.kimi.ai/blog/kimi-k3-1-pro">Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence (Moonshot AI)</a></li>
+<li><a href="https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response">A major step change in AI’s offensive cyber capability demands a response (National Cyber Security Centre)</a></li>
+<li><a href="https://www.aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber">How Far Behind the Frontier are Leading Open Weight Models on Cyber? (UK AI Security Institute)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {UK {AI} {Security} {Institute:} {Downloadable} {Kimi} {K3.1}
+    {Pro} {Hacks} {About} as {Well} as {Claude} {Mythos} 5},
+  date = {2026-12-13},
+  url = {https://toknow.ai/posts/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“UK AI Security Institute: Downloadable Kimi
+K3.1 Pro Hacks About as Well as Claude Mythos 5.”</span> <a href="https://toknow.ai/posts/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges/">https://toknow.ai/posts/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges/</a>.
+</div></div></section></div> ]]></description>
+  <category>cyber-security</category>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges/</guid>
+  <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/aisi-kimi-k3-1-pro-matches-claude-mythos-5-cyber-ranges/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>AlphaFold Kinome: AI That Ranks Which Enzyme Switches Each Protein On or Off</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/alphafold-kinome-150-million-kinase-predictions-yeast-test/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/alphafold-kinome-150-million-kinase-predictions-yeast-test" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/alphafold-kinome-150-million-kinase-predictions-yeast-test/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/alphafold-kinome-150-million-kinase-predictions-yeast-test/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<p>AlphaFold Kinome is a Google DeepMind AI model that ranks which enzyme most likely switches a given protein on or off, so biologists know what to test first. Cells flip these switches by attaching chemical tags called phosphates at specific spots, and enzymes called kinases do the attaching. For more than 95% of known tag spots, nobody knows the responsible kinase. More than 150 million of the model’s rankings for six species now sit in the AlphaFold Database, free for non-commercial research. In the team’s tests on human spots with known answers, the right kinase typically landed in the top 12 of 372 candidates.</p>
+<p>Lab screens on short protein fragments typically put the right kinase in the top 33, so biologists would test nearly two-thirds fewer candidates. Nature notes that faulty cell signalling drives many diseases, especially cancers, and is a key target for drug treatments. Each spot also gets one of five trust labels, and the lowest one says not to rely on that spot’s ranking.</p>
+<p>In one test in living yeast, Paul Nurse’s lab at the Francis Crick Institute switched off Ark1, a cell-division kinase. Within 15 minutes, 16 tag spots on 14 proteins lost their tags, 11 with no earlier link to Ark1. The model, trained only on human and mouse data, had ranked Ark1 first among 109 yeast kinases for 8 of the 16. The release covers only kinases that tag the protein building blocks serine and threonine, which carry over 90% of a cell’s tags.</p>
+<p>Read More: <a href="../../posts/claude-scorpion-neurotoxin-binders-211-designs/index.html">An Anthropic Model Designs Proteins That Stick to Scorpion Toxins</a>, where two labs tested 211 AI-designed proteins and 17 passed the binding bar</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">AlphaFold Kinome: Mapping the internal wiring of the cell (Google DeepMind)</a></li>
+<li><a href="https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf">Structure-based prediction of kinase signalling across evolution (Google DeepMind preprint, PDF)</a></li>
+<li><a href="https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/">AlphaFold Database to integrate kinase data (EMBL)</a></li>
+<li><a href="https://www.nature.com/articles/d41586-026-04042-7">New AlphaFold model maps hidden chemical signals in cells (Nature)</a></li>
+<li><a href="https://alphafold.ebi.ac.uk/entry/AF-P04050-F1">RPB1 entry with predicted phosphorylation sites from AlphaFold Kinome (AlphaFold Database)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {AlphaFold {Kinome:} {AI} {That} {Ranks} {Which} {Enzyme}
+    {Switches} {Each} {Protein} {On} or {Off}},
+  date = {2026-12-13},
+  url = {https://toknow.ai/posts/alphafold-kinome-150-million-kinase-predictions-yeast-test/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“AlphaFold Kinome: AI That Ranks Which
+Enzyme Switches Each Protein On or Off.”</span> <a href="https://toknow.ai/posts/alphafold-kinome-150-million-kinase-predictions-yeast-test/">https://toknow.ai/posts/alphafold-kinome-150-million-kinase-predictions-yeast-test/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/alphafold-kinome-150-million-kinase-predictions-yeast-test/</guid>
+  <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/alphafold-kinome-150-million-kinase-predictions-yeast-test/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>Anthropic Moves Its Risk Rating for AI Building AI From “Low” to “Uncertain”</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/anthropic-model-7-ai-research-risk-uncertain-recursive-self-improvement-paper/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/anthropic-model-7-ai-research-risk-uncertain-recursive-self-improvement-paper" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/anthropic-model-7-ai-research-risk-uncertain-recursive-self-improvement-paper/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/anthropic-model-7-ai-research-risk-uncertain-recursive-self-improvement-paper/image.png" class="img-fluid" decoding="async" loading="lazy"></a></p>
+<p>On December 10, Anthropic raised its rating of the catastrophic risk from AI doing the research that builds the next AI, from “low” to “uncertain”. It can no longer confidently call the risk low, though “medium” or “high” would overstate it. Its internal Model 7 crossed a threshold in Anthropic’s safety policy: progress at twice the old pace, likely because AI automates research. The company’s overall capability score rises 2.17 times faster than before about October 2025. In some cases, models build improvements on their own that are good enough to use directly.</p>
+<p>Anthropic names security as a central reason for the new rating: no leading developer can stop the most sophisticated attackers from stealing a trained model, which could speed up the thief’s AI work. The company delayed its next major training run by at least six weeks and is moving over 100 more staff to safety and security. A separate update keeps the risk of AI acting against human wishes at “low”, though higher than in August.</p>
+<p>An Anthropic Institute working paper models how fast progress could run; its six authors speak for themselves. Without a slowdown, the capability score, about 186 today, passes 300 by the end of 2028 in 69% of the paper’s scenarios. That would be at least as big a jump as from GPT-2, a 2019 model, to today’s best. The paper says these shares are not probabilities. In the model, a three-month wait before new models do research cuts the share to 39%.</p>
+<p>Read More: <a href="../../posts/anthropic-ai-improving-twice-as-fast-metr-outside-review/index.html">Anthropic’s AI Now Improves About Twice as Fast, an Outside Review Estimates</a>, where METR judged it plausible that Anthropic had crossed this same early-warning line by July 15; <a href="../../posts/pace-the-frontier-perplexity-limits-openai-anthropic-metr/index.html">OpenAI and Anthropic Publish How Fast Their AI Improves and Disagree on the Yardstick</a>, which covers Anthropic’s 14-day wait and Dario Amodei’s proposal of a 60 to 90 day legal wait; and <a href="../../posts/ai-weekly-cryo-em-eye-screenings-kidney-cancer-ai-bills/index.html">AI Summary: Molecule Maps, a Million Eye Screenings, Kidney Cancer Scans, California’s AI Bills</a>, which covers a California bill that would cap how much computing power the biggest developers spend building new models</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://www.anthropic.com/news/risk-report-updates">Updating the alignment and AI R&amp;D risk assessments from our August Risk Report (Anthropic)</a></li>
+<li><a href="https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf">December 2026 AI R&amp;D Risk Update (Anthropic, PDF)</a></li>
+<li><a href="https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf">December 2026 Alignment Risk Update (Anthropic, PDF)</a></li>
+<li><a href="https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf">Recursive self-improvement and the pace of AI progress (The Anthropic Institute, PDF)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {Anthropic {Moves} {Its} {Risk} {Rating} for {AI} {Building}
+    {AI} {From} “{Low}” to “{Uncertain}”},
+  date = {2026-12-13},
+  url = {https://toknow.ai/posts/anthropic-model-7-ai-research-risk-uncertain-recursive-self-improvement-paper/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“Anthropic Moves Its Risk Rating for AI
+Building AI From <span>‘Low’</span> to <span>‘Uncertain’</span>.”</span>
+<a href="https://toknow.ai/posts/anthropic-model-7-ai-research-risk-uncertain-recursive-self-improvement-paper/">https://toknow.ai/posts/anthropic-model-7-ai-research-risk-uncertain-recursive-self-improvement-paper/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/anthropic-model-7-ai-research-risk-uncertain-recursive-self-improvement-paper/</guid>
+  <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/anthropic-model-7-ai-research-risk-uncertain-recursive-self-improvement-paper/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>GPT-6.3 Astra: OpenAI’s AI Model That Takes In Audio and Video and Can Work for Hours on One Task</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/gpt-6-3-astra-audio-video-persistent-mode-artificial-analysis/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/gpt-6-3-astra-audio-video-persistent-mode-artificial-analysis" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/gpt-6-3-astra-audio-video-persistent-mode-artificial-analysis/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/gpt-6-3-astra-audio-video-persistent-mode-artificial-analysis/image.png" class="img-fluid" loading="lazy" decoding="async"></a></p>
+<p>GPT-6.3 Astra is OpenAI’s newest top AI model, rolling out since December 11 in ChatGPT, Codex (OpenAI’s coding tool) and its API. Astra takes in sound and video directly, where its earlier models worked from transcripts or still frames, so OpenAI says it can pick up a speaker’s tone or find where an AI phone agent interrupted a caller. On LVBench, a test of questions about hour-long videos, the company’s chart shows 90.6% right at an estimated $0.26 per answer, against 89.5% at $5.11 for its predecessor, GPT-6.2 Astra. A new persistent mode in Codex and the API lets Astra work on one request for hours without further prompts. On math research problems that were unsolved when first posed, it scored 78.5% in OpenAI’s tests after an estimated 13.1 hours, against 67.3% in 44.1 minutes at its top regular setting.</p>
+<p>The independent testing site Artificial Analysis combines nine tests of knowledge work, coding and science into an Intelligence Index. GPT-6.3 Astra scores 64, second to Anthropic’s Claude Fable 5.2 at 65. A task from the index averages $6.13 on Astra against $26.54 on Fable, so Astra costs about a quarter as much for one index point less. Astra’s hallucination rate, how often it gives a wrong answer when it should admit it does not know, is 64% on the site’s <a href="https://artificialanalysis.ai/evaluations/omniscience">3,000-question test</a>, against 59% for GPT-6.2 Astra and Fable. In the site’s run, persistent mode scored 63 against 64 at the top regular setting, at three times the cost.</p>
+<p>Read More: <a href="../../posts/aisi-zero-energy-cyber-range-gpt-6-2-astra-12-of-12/index.html">OpenAI’s GPT-6.2 Astra Broke Into the UK AI Security Institute’s Hardest Test Network in 12 of 12 Runs</a>, the UK institute’s test of Astra’s predecessor, where the institute estimated a median cost of $168 per solve</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">Introducing GPT-6.3 Astra (OpenAI)</a></li>
+<li><a href="https://learn.chatgpt.com/docs/whats-new/gpt-63-astra">GPT-6.3 Astra in ChatGPT, Codex, and the API (OpenAI)</a></li>
+<li><a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">OpenAI’s GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task (Artificial Analysis)</a></li>
+<li><a href="https://artificialanalysis.ai/models/gpt-6-3-astra">GPT-6.3 Astra: Intelligence, Performance &amp; Price Analysis (Artificial Analysis)</a></li>
+<li><a href="https://artificialanalysis.ai/evaluations/omniscience">AA-Omniscience v1.1: Knowledge and Hallucination Benchmark (Artificial Analysis)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {GPT-6.3 {Astra:} {OpenAI’s} {AI} {Model} {That} {Takes} {In}
+    {Audio} and {Video} and {Can} {Work} for {Hours} on {One} {Task}},
+  date = {2026-12-13},
+  url = {https://toknow.ai/posts/gpt-6-3-astra-audio-video-persistent-mode-artificial-analysis/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“GPT-6.3 Astra: OpenAI’s AI Model That Takes
+In Audio and Video and Can Work for Hours on One Task.”</span> <a href="https://toknow.ai/posts/gpt-6-3-astra-audio-video-persistent-mode-artificial-analysis/">https://toknow.ai/posts/gpt-6-3-astra-audio-video-persistent-mode-artificial-analysis/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/gpt-6-3-astra-audio-video-persistent-mode-artificial-analysis/</guid>
+  <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/gpt-6-3-astra-audio-video-persistent-mode-artificial-analysis/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>bitnet.cpp: Microsoft’s Free Program for 1-Bit AI on Normal Processors, With Its 6.17x Speed Claim Checked</title>
+  <dc:creator>Kabui, Charles</dc:creator>
+  <link>https://toknow.ai/posts/bitnet-cpp-1-bit-llm-cpu-claims-checked/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+        <img src="https://toknow.ai/pageviews?page_path=/posts/bitnet-cpp-1-bit-llm-cpu-claims-checked" class="rounded mx-auto d-block" style="height: 1.3em;">
+      
+<hr class="mt-1 mb-1 w-50 mx-auto">
+<div class="d-flex 
+      justify-content-center 
+      gap-3 align-items-center 
+      flex-wrap 
+      clearfix 
+      p-1 
+      post_action_buttons">
+<a target="_blank" class="btn btn-outline-success btn-sm" href="https://toknow.ai/posts/bitnet-cpp-1-bit-llm-cpu-claims-checked/index.pdf"><i class="bi bi-file-pdf"></i> Download as PDF</a>
+</div>
+<hr class="mt-1 mb-1 w-50 mx-auto mb-5">
+<p><a href="image.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://toknow.ai/posts/bitnet-cpp-1-bit-llm-cpu-claims-checked/image.png" class="img-fluid" decoding="async" loading="lazy"></a></p>
+<p>bitnet.cpp is a free Microsoft program that lets developers run “1-bit” AI chat models on an ordinary computer processor, with no graphics card. In these models each learned number (a parameter) is only -1, 0 or +1, so it takes about 2 bits instead of 16 and the processor reads far less memory. In Microsoft’s tests, its official 2.4-billion-parameter model writes one token (a word piece) in 29 milliseconds on a laptop, against 65 for Alibaba’s regular 16-bit Qwen2.5 1.5B. Across 16 tests of knowledge, reasoning, maths and coding, it scores 54.19 on average, just below Qwen’s 55.23.</p>
+<p>On a Raspberry Pi 5, a cheap hobby board, Adafruit measured the model at 6.43 tokens a second, inside the 5 to 7 that Microsoft’s October 2024 paper calls human reading speed. That paper’s headline numbers come from dummy models, built at real sizes but never trained, so they measure speed, not answer quality. The “up to 6.17x faster” is the best case: a 13-billion-parameter dummy model on one Intel laptop, against a 16-bit version running in llama.cpp, a popular program for running AI locally. A 2.5-billion-parameter dummy model, nearest the official size, gains 4.19x there.</p>
+<p>The “82.2% less energy per token” comes from a 7-billion-parameter dummy model on the same laptop. The “100-billion-parameter model on one processor” is another dummy, at 6.58 tokens a second on an Apple M2 Ultra and 1.70 on the Intel laptop. It runs only 1-bit models, and community ones from other groups reach 10 billion parameters.</p>
+<p>Read More: <a href="../../posts/google-turboquant-llm-memory-compression-3-bit-zero-loss/index.html">Google TurboQuant: Shrinking LLM Memory 6x at 3 Bits With Zero Quality Loss</a>, which compresses the working memory a model fills while it writes, a different part from the stored numbers that 1-bit models shrink</p>
+<p>Sources:</p>
+<ul>
+<li><a href="https://arxiv.org/html/2410.16144">1-bit AI Infra: Part 1.1, Fast and Lossless BitNet b1.58 Inference on CPUs (arXiv)</a></li>
+<li><a href="https://arxiv.org/html/2504.12285">BitNet b1.58 2B4T Technical Report (arXiv)</a></li>
+<li><a href="https://github.com/microsoft/BitNet">microsoft/BitNet: Official inference framework for 1-bit LLMs (GitHub)</a></li>
+<li><a href="https://learn.adafruit.com/local-llms-on-raspberry-pi/bitnet">BitNet | Local LLMs on Raspberry Pi (Adafruit Learning System)</a></li>
+</ul>
+
+
+<hr>
+<div class="disclaimer">
+<p><strong><em>Disclaimer:</em></strong> <em>For information only. Accuracy or completeness not guaranteed. Illegal use prohibited. Not professional advice or solicitation.</em> <strong><em>Read more: <a href="https://toknow.ai/terms-of-service">/terms-of-service</a></em></strong></p>
+</div>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div>GNU GENERAL PUBLIC LICENSE v3.0<a rel="license" href="https://www.gnu.org/licenses/gpl-3.0.en.html">(View License)</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@misc{kabui2026,
+  author = {{Kabui, Charles}},
+  title = {Bitnet.cpp: {Microsoft’s} {Free} {Program} for {1-Bit} {AI}
+    on {Normal} {Processors,} {With} {Its} 6.17x {Speed} {Claim}
+    {Checked}},
+  date = {2026-12-09},
+  url = {https://toknow.ai/posts/bitnet-cpp-1-bit-llm-cpu-claims-checked/},
+  langid = {en-GB}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-kabui2026" class="csl-entry quarto-appendix-citeas">
+Kabui, Charles. 2026. <span>“Bitnet.cpp: Microsoft’s Free Program for
+1-Bit AI on Normal Processors, With Its 6.17x Speed Claim
+Checked.”</span> <a href="https://toknow.ai/posts/bitnet-cpp-1-bit-llm-cpu-claims-checked/">https://toknow.ai/posts/bitnet-cpp-1-bit-llm-cpu-claims-checked/</a>.
+</div></div></section></div> ]]></description>
+  <category>artificial-intelligence</category>
+  <guid>https://toknow.ai/posts/bitnet-cpp-1-bit-llm-cpu-claims-checked/</guid>
+  <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://toknow.ai/posts/bitnet-cpp-1-bit-llm-cpu-claims-checked/image.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+</channel>
+</rss>
